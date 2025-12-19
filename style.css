@@ -1,0 +1,66 @@
+body {
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    background-color: #f4f7f6;
+    margin: 20px;
+    color: #333;
+}
+
+h1, h2 {
+    color: #2c3e50;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin-bottom: 20px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #4CAF50;
+    color: white;
+}
+
+/* サムネイル画像のサイズ調整 */
+.thumb-img {
+    width: 120px;
+    height: auto;
+    border-radius: 4px;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.video-title {
+    font-size: 0.9em;
+    font-weight: bold;
+    display: block;
+}
+
+/* 列幅の調整 */
+#output th:nth-child(1) { width: 25%; } /* 情報源URL/プレビュー */
+#output th:nth-child(4) { width: 35%; } /* 概略 */
+
+textarea {
+    width: 100%;
+    height: 60px;
+}
+
+input[type="url"], input[type="text"] {
+    width: 100%;
+    padding: 5px;
+}
+
+.delete-btn {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 3px;
+    cursor: pointer;
+}
